@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio e currículo futurista em estilo cyberpunk.">
+  <title>SEU NOME | Portfolio Futurista</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-purple">
+  <!-- Barra de progresso do scroll -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <!-- Partículas de fundo discretas -->
+  <canvas id="particlesCanvas" aria-hidden="true"></canvas>
+  <!-- Glow do cursor (desativado em mobile/reduced motion) -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Navegação fixa -->
+  <header class="site-header glass" id="topo">
+    <div class="brand">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span class="brand-name">SEU NOME</span>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="mainNav" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#educacao">Educação</a>
+      <a href="#certificacoes">Certificações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <button id="themeToggle" class="theme-toggle" aria-label="Alternar entre tema Neon Purple e Neon Cyan">
+      Neon Purple
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="section hero reveal">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">PORTFOLIO + CV</p>
+          <h1>SEU NOME</h1>
+          <h2>Cargo/Área (ex: Desenvolvedor(a) Full Stack | UI/UX | Data)</h2>
+          <p class="hero-summary">
+            Resumo profissional linha 1: descreva sua experiência principal e foco de atuação.
+          </p>
+          <p class="hero-summary">
+            Resumo profissional linha 2: destaque resultados, tecnologias e objetivos de carreira.
+          </p>
+
+          <div class="hero-actions">
+            <a href="SEU_CV.pdf" class="btn btn-primary" download aria-label="Baixar currículo em PDF">Baixar CV (PDF)</a>
+            <a href="#projetos" class="btn btn-outline" aria-label="Ir para seção de projetos">Ver Projetos</a>
+          </div>
+
+          <div class="social-links" aria-label="Links sociais">
+            <a href="https://github.com/SEU_USUARIO" target="_blank" rel="noopener noreferrer" aria-label="Abrir GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 0 0-3.32 20.46c.53.1.72-.23.72-.52v-1.82c-2.94.64-3.56-1.24-3.56-1.24-.48-1.21-1.16-1.54-1.16-1.54-.95-.65.07-.64.07-.64 1.05.08 1.6 1.08 1.6 1.08.93 1.6 2.45 1.14 3.04.87.1-.68.36-1.14.65-1.4-2.35-.27-4.83-1.18-4.83-5.24 0-1.16.41-2.1 1.08-2.85-.11-.27-.47-1.37.1-2.86 0 0 .88-.28 2.88 1.09a9.9 9.9 0 0 1 5.24 0c2-1.37 2.88-1.09 2.88-1.09.57 1.49.21 2.59.1 2.86.67.75 1.08 1.69 1.08 2.85 0 4.07-2.49 4.97-4.86 5.24.37.32.7.95.7 1.91v2.84c0 .29.19.63.73.52A10.5 10.5 0 0 0 12 1.5Z"></path></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/SEU_USUARIO" target="_blank" rel="noopener noreferrer" aria-label="Abrir LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 8.5v12H2.95v-12h3.99ZM4.95 2.5a2.31 2.31 0 1 1 0 4.62 2.31 2.31 0 0 1 0-4.62ZM21.04 13.44v7.06h-3.99v-6.6c0-1.57-.56-2.64-1.96-2.64-1.07 0-1.71.72-1.99 1.42-.1.25-.13.6-.13.95v6.87H8.98s.05-11.15 0-12h3.99v1.7c.53-.81 1.48-1.96 3.61-1.96 2.64 0 4.46 1.73 4.46 5.2Z"></path></svg>
+            </a>
+            <a href="mailto:seuemail@exemplo.com" aria-label="Enviar email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18A1.5 1.5 0 0 1 22.5 7v10A1.5 1.5 0 0 1 21 18.5H3A1.5 1.5 0 0 1 1.5 17V7A1.5 1.5 0 0 1 3 5.5Zm0 1.5v.35L12 12.8l9-5.45V7H3Zm18 10v-7.9l-8.56 5.18a.75.75 0 0 1-.88 0L3 9.1V17h18Z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-panel glass">
+          <p class="panel-label">STATUS</p>
+          <ul>
+            <li><strong>Disponível:</strong> Sim, para novas oportunidades</li>
+            <li><strong>Foco atual:</strong> Produtos digitais com alta performance</li>
+            <li><strong>Stack principal:</strong> JS/TS, APIs, Cloud, Design Systems</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section reveal">
+      <h2 class="section-title">Sobre Mim</h2>
+      <div class="about-grid">
+        <div class="photo-placeholder" aria-label="Foto de perfil placeholder">FOTO</div>
+
+        <div class="about-content">
+          <p>
+            Sou um(a) profissional focado(a) em criar soluções digitais com usabilidade, performance e impacto real.
+            Tenho experiência em projetos de ponta a ponta, desde discovery e arquitetura até entrega contínua e monitoramento.
+            Atuo em ambientes colaborativos, com comunicação clara entre produto, design e engenharia.
+            Priorizo qualidade de código, automação e melhoria contínua de processos.
+            Minha abordagem combina visão estratégica de negócio com execução técnica orientada a resultados.
+            Também valorizo documentação, mentoria e cultura de aprendizado constante.
+          </p>
+
+          <div class="about-cards">
+            <article class="mini-card glass"><h3>Localização</h3><p>SUA CIDADE, SEU ESTADO</p></article>
+            <article class="mini-card glass"><h3>Idiomas</h3><p>Português (Nativo), Inglês (Avançado), Espanhol (Intermediário)</p></article>
+            <article class="mini-card glass"><h3>Disponibilidade</h3><p>Imediata / A combinar</p></article>
+            <article class="mini-card glass"><h3>Modalidade</h3><p>Remoto, Híbrido ou Presencial</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline preenchida via script.js -->
+    <section id="experiencia" class="section reveal">
+      <h2 class="section-title">Experiência</h2>
+      <div id="experienceTimeline" class="timeline" aria-live="polite"></div>
+    </section>
+
+    <!-- Cards + filtro de categoria -->
+    <section id="projetos" class="section reveal">
+      <h2 class="section-title">Projetos</h2>
+
+      <div class="project-filters" role="tablist" aria-label="Filtro de projetos por categoria">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+        <button class="filter-btn" data-filter="front" role="tab" aria-selected="false">Front</button>
+        <button class="filter-btn" data-filter="back" role="tab" aria-selected="false">Back</button>
+        <button class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">Mobile</button>
+        <button class="filter-btn" data-filter="data" role="tab" aria-selected="false">Data</button>
+        <button class="filter-btn" data-filter="design" role="tab" aria-selected="false">Design</button>
+      </div>
+
+      <div id="projectsGrid" class="projects-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- Habilidades com medidores animados -->
+    <section id="habilidades" class="section reveal">
+      <h2 class="section-title">Habilidades</h2>
+      <div class="skills-grid">
+        <article class="skills-card glass">
+          <h3>Técnicas</h3>
+          <div id="technicalSkills" class="meter-list"></div>
+        </article>
+
+        <article class="skills-card glass">
+          <h3>Ferramentas</h3>
+          <div id="toolsSkills" class="tag-list"></div>
+        </article>
+
+        <article class="skills-card glass">
+          <h3>Soft Skills</h3>
+          <div id="softSkills" class="tag-list"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="educacao" class="section reveal">
+      <h2 class="section-title">Educação</h2>
+      <div id="educationList" class="education-list"></div>
+    </section>
+
+    <section id="certificacoes" class="section reveal">
+      <h2 class="section-title">Certificações &amp; Conquistas</h2>
+
+      <div id="certificationsGrid" class="cert-grid"></div>
+
+      <div class="achievements glass">
+        <h3>Conquistas em Destaque</h3>
+        <ul id="achievementsList"></ul>
+      </div>
+    </section>
+
+    <!-- Formulário com validação JS -->
+    <section id="contato" class="section reveal">
+      <h2 class="section-title">Contato</h2>
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form glass" novalidate>
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" placeholder="Seu nome" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="seuemail@exemplo.com" required>
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+
+          <button type="submit" class="btn btn-primary" aria-label="Enviar mensagem">Enviar Mensagem</button>
+          <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-cards">
+          <article class="mini-card glass"><h3>Email</h3><p>seuemail@exemplo.com</p></article>
+          <article class="mini-card glass"><h3>WhatsApp</h3><p>+55 (00) 00000-0000</p></article>
+          <article class="mini-card glass"><h3>Local</h3><p>SUA CIDADE, SEU ESTADO - BR</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Construindo experiências digitais com estética futurista e impacto real.</p>
+    <div class="footer-links">
+      <a href="https://github.com/SEU_USUARIO" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/SEU_USUARIO" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:seuemail@exemplo.com">Email</a>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">▲</button>
+
+  <!-- Interações, dados dinâmicos e animações -->
+  <script src="script.js"></script>
+</body>
+</html>
